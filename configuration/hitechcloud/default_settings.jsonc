@@ -1,0 +1,6 @@
+// HiTechCloud customer MCP. Leave empty to sign in with HiTechCloud ID (OAuth) in your browser.
+// To use a personal access token (hbuat_...) instead, set "auth": "token" and export it before
+// starting Zed:  export HITECHCLOUD_TOKEN=hbuat_...
+{
+  "auth": "oauth"
+}
