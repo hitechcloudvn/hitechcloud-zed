@@ -116,7 +116,7 @@ của HiTechCloud, sau khi tự thử dev extension:
    ```toml
    [hitechcloud]
    submodule = "extensions/hitechcloud"
-   version = "0.1.0"
+   version = "0.1.1"
    ```
 
 3. Chạy `pnpm sort-extensions`, mở pull request và tự trả lời câu hỏi review.
