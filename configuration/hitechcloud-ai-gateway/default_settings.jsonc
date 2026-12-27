@@ -1,0 +1,7 @@
+// HiTechCloud AI Gateway model MCP (list_models, chat, embed, get_balance, ...).
+// Create an API key (sk-...) in AI Hub → AI Gateway → API keys and export it before starting Zed:
+//   export HITECHCLOUD_AI_API_KEY=sk-...
+{
+  "auth": "token",
+  "token_env": "HITECHCLOUD_AI_API_KEY"
+}

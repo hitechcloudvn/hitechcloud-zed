@@ -1,0 +1,22 @@
+[package]
+name = "hitechcloud_zed"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "HiTechCloud extension for Zed: HiTechCloud MCP context servers"
+repository = "https://github.com/hitechcloudvn/hitechcloud-zed"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"
+serde = { version = "1", features = ["derive"] }
+schemars = "0.8"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
