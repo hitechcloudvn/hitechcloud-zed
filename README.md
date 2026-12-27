@@ -119,7 +119,7 @@ maintainer should, after testing the dev extension locally:
    ```toml
    [hitechcloud]
    submodule = "extensions/hitechcloud"
-   version = "0.1.0"
+   version = "0.1.1"
    ```
 
 3. Run `pnpm sort-extensions`, open the pull request and answer review questions personally.
