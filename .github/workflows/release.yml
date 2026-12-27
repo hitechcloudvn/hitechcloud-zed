@@ -47,6 +47,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # A tag re-pushed after a history rewrite re-runs this workflow; keep the
+          # published release (and its assets) unchanged instead of failing.
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            echo "::notice::Release ${GITHUB_REF_NAME} already exists; nothing to publish."
+            exit 0
+          fi
           awk -v ver="${GITHUB_REF_NAME#v}" '
             $0 ~ "^## \\[" ver "\\]" {found=1; next}
             found && /^## \[/ {exit}
