@@ -1,13 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for Zed: Two ways to give the Zed agent your HiTechCloud account and the AI Gateway tools"></p>
 
 # HiTechCloud for Zed
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Connect the [Zed](https://zed.dev) agent to your [HiTechCloud](https://hitechcloud.vn) account:
-services and VPS, domains, DNS, invoices and support tickets through the HiTechCloud customer MCP
-server, plus the HiTechCloud AI Gateway model tools.
+Connect the [Zed](https://zed.dev) agent to your [HiTechCloud](https://hitechcloud.vn) account: services and VPS, domains, DNS, invoices and tickets through the customer MCP server, plus the model tools of the AI Gateway. On a current Zed a few lines in `settings.json` are enough. The Rust extension in this repository is for tokens, the AI Gateway and people who prefer an extension.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-zed-en.pptx), [PDF](docs/presentation/hitechcloud-zed-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the project provides: Account tools; Token handling; Pinned bridge; Agent rules"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Edit settings → Sign in → Choose scopes → Ask in the panel"></p>
+
+## Two ways to connect
 
 There are two ways to connect. Both end up with the same tools in the Agent Panel.
 
@@ -94,6 +101,9 @@ Rules Library). It carries the HiTechCloud safety rules: start with `whoami`, ne
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
@@ -134,3 +144,7 @@ maintainer should, after testing the dev extension locally:
 ## License
 
 [MIT](LICENSE)
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)

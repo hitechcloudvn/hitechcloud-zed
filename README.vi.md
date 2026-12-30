@@ -1,13 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho Zed: Hai cách để agent của Zed dùng tài khoản HiTechCloud và công cụ AI Gateway"></p>
 
 # HiTechCloud cho Zed
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Kết nối agent của [Zed](https://zed.dev) với tài khoản [HiTechCloud](https://hitechcloud.vn): dịch vụ
-và VPS, tên miền, DNS, hoá đơn, ticket hỗ trợ qua MCP khách hàng của HiTechCloud, cùng các công cụ mô
-hình của AI Gateway.
+Kết nối agent của [Zed](https://zed.dev) với tài khoản [HiTechCloud](https://hitechcloud.vn): dịch vụ và VPS, tên miền, DNS, hoá đơn, ticket qua MCP khách hàng, cùng các công cụ mô hình của AI Gateway. Với bản Zed mới, vài dòng trong `settings.json` là đủ. Extension Rust trong repo dành cho trường hợp dùng token, AI Gateway hoặc khi bạn thích cài dạng extension.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-zed-vi.pptx), [PDF](docs/presentation/hitechcloud-zed-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Dự án có những gì: Công cụ tài khoản; Cách dùng token; Cầu nối cố định; Quy tắc cho agent"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Sửa cấu hình → Đăng nhập → Chọn quyền → Hỏi trong panel"></p>
+
+## Hai cách kết nối
 
 Có hai cách kết nối, cùng cho ra một bộ công cụ trong Agent Panel.
 
@@ -91,6 +98,9 @@ Rules Library). Tệp có các quy tắc an toàn của HiTechCloud: bắt đầ
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-zed/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
@@ -131,3 +141,7 @@ của HiTechCloud, sau khi tự thử dev extension:
 ## Giấy phép
 
 [MIT](LICENSE)
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
